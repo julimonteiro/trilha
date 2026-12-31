@@ -88,7 +88,8 @@ public class LessonActivity extends Activity {
         handler.removeCallbacks(tick);
         if (service != null) {
             service.listener = null;
-            // screen off keeps the island open; leaving a paused one lets the service go
+            // going back to the trail stops the audio; screen off or another app doesn't
+            if (isFinishing()) service.pause();
             if (!isChangingConfigurations()) service.leave();
         }
         if (bound) unbindService(connection);
