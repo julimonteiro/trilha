@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Trilha</string>
+    <string name="channel">Playback</string>
+    <string name="add">Add zip</string>
+    <string name="importing">Importing…</string>
+    <string name="empty">Add a .zip with your audios\nand the trail builds itself.</string>
+    <string name="import_failed">Couldn\'t read audios from that zip.</string>
+    <string name="unit">Unit %1$d</string>
+    <string name="booklets">Booklets %1$03d–%2$03d</string>
+    <string name="progress">%1$d of %2$d done</string>
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete_message">Its audios and island progress will be removed from this app.</string>
+    <string name="locked">Finish the island before this one.</string>
+    <string name="state_done">done</string>
+    <string name="state_next">next</string>
+    <string name="state_locked">locked</string>
+    <string name="streak">Streak</string>
+    <string name="days">Days studied</string>
+    <string name="islands">Islands done</string>
+    <string name="back">Back</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="play_of">Listen %1$d of %2$d</string>
+    <string name="listening">Listen carefully</string>
+    <string name="paused">Paused</string>
+    <string name="booklet_title">Do your booklet</string>
+    <string name="booklet_hint">Take your time. Continue when you finish.</string>
+    <string name="continue_after">I did it — continue</string>
+    <string name="island_done">Island complete!</string>
+    <string name="done_hint">The next one is unlocked.</string>
+    <string name="back_to_trail">Back to the trail</string>
+    <string name="play_failed">Couldn\'t play this audio.</string>
+    <string name="position">Position in the audio</string>
+    <plurals name="imported">
+        <item quantity="one">%d audio added</item>
+        <item quantity="other">%d audios added</item>
+    </plurals>
+</resources>

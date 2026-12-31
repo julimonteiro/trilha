@@ -1,0 +1,12 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+.DS_Store
+# Kumon audio is protected material: never commit it
+*.zip
+*.mp3
+*.m4a
+*.ogg
+*.wav

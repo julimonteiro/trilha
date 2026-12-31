@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">Trilha</string>
+    <string name="channel">Reprodução</string>
+    <string name="add">Adicionar zip</string>
+    <string name="importing">Importando…</string>
+    <string name="empty">Adicione um .zip com seus áudios\ne a trilha se monta sozinha.</string>
+    <string name="import_failed">Não consegui ler áudios desse zip.</string>
+    <string name="unit">Unidade %1$d</string>
+    <string name="booklets">Bloquinhos %1$03d–%2$03d</string>
+    <string name="progress">%1$d de %2$d feitas</string>
+    <string name="delete">Apagar</string>
+    <string name="delete_title">Apagar %1$s?</string>
+    <string name="delete_message">Os áudios e o progresso das ilhas saem deste app.</string>
+    <string name="locked">Termine a ilha anterior.</string>
+    <string name="state_done">feita</string>
+    <string name="state_next">próxima</string>
+    <string name="state_locked">bloqueada</string>
+    <string name="streak">Ofensiva</string>
+    <string name="days">Dias estudados</string>
+    <string name="islands">Ilhas feitas</string>
+    <string name="back">Voltar</string>
+    <string name="play">Tocar</string>
+    <string name="pause">Pausar</string>
+    <string name="play_of">Escuta %1$d de %2$d</string>
+    <string name="listening">Ouça com atenção</string>
+    <string name="paused">Pausado</string>
+    <string name="booklet_title">Faça o bloquinho</string>
+    <string name="booklet_hint">Sem pressa. Continue quando terminar.</string>
+    <string name="continue_after">Terminei, continuar</string>
+    <string name="island_done">Ilha concluída!</string>
+    <string name="done_hint">A próxima está liberada.</string>
+    <string name="back_to_trail">Voltar à trilha</string>
+    <string name="play_failed">Não consegui tocar este áudio.</string>
+    <string name="position">Posição no áudio</string>
+    <plurals name="imported">
+        <item quantity="one">%d áudio adicionado</item>
+        <item quantity="other">%d áudios adicionados</item>
+    </plurals>
+</resources>
